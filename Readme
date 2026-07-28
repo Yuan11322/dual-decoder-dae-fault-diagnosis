@@ -1,0 +1,36 @@
+# Dual-Decoder Denoising Autoencoder for Diesel Engine Fault Diagnosis
+
+## Overview
+Brief description of the proposed method.
+
+## Dataset
+The code uses the publicly available 3500-DEFault dataset.
+
+## Environment
+Python version and package requirements.
+
+## Data Preparation
+How to download, place, and preprocess the dataset.
+
+## Training
+Commands for training:
+1. Denoising autoencoder
+2. Normal-manifold decoder
+3. Dual-channel classifier
+
+## Evaluation
+Commands for reproducing:
+- Denoising results
+- Anomaly detection
+- Ablation experiments
+- Baseline comparisons
+- Results under different SNRs
+
+## Reproducibility
+Random seeds and data-splitting method.
+
+## Citation
+Citation information for the paper and software.
+
+## License
+Software license.
